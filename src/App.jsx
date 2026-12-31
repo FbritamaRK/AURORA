@@ -13,6 +13,7 @@ import Faq from './sections/Faq'
 import Fx from './components/Fx'
 import Why from './sections/Why'
 import Tagline from './components/Tagline'
+import Meteors from './components/Meteors'
 import CTA from './sections/CTA'
 import Footer from './sections/Footer'
 gsap.registerPlugin(ScrollTrigger)
@@ -28,5 +29,5 @@ export default function App() {
     return () => { gsap.ticker.remove(raf); lenis.destroy() }
   }, [])
   useEffect(() => { document.fonts.ready.then(() => ScrollTrigger.refresh()) }, [])
-  return (<><Sky/><Navbar/><main><Hero/>{[AboutUs, Why, Destinations, Tagline, Packages, Gallery, Faq].map((S, i) => <Fx key={i}><S/></Fx>)}<CTA/></main><Footer/></>)
+  return (<><Sky/><Meteors/><Navbar/><main><Hero/>{[AboutUs, Why, Destinations, Tagline, Packages, Gallery, Faq].map((S, i) => <Fx key={i}><S/></Fx>)}<CTA/></main><Footer/></>)
 }

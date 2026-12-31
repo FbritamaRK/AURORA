@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { ListIcon, XIcon, ArrowUpRightIcon } from '@phosphor-icons/react'
+import { ListIcon, XIcon } from '@phosphor-icons/react'
 import { nav, wa } from '../data'
 export default function Navbar() {
   const [open, setOpen] = useState(false), [solid, setSolid] = useState(false), [current, setCurrent] = useState('home'), [hover, setHover] = useState(null)
@@ -26,7 +26,7 @@ export default function Navbar() {
             </a>))}
         </nav>
         <div className="flex items-center gap-1">
-          <a href={wa()} className="group flex items-center gap-2 rounded-full bg-snow py-1.5 pl-4 pr-1.5 text-sm text-navy">Book trip<span className="rounded-full bg-aurora p-1.5 transition group-hover:rotate-45"><ArrowUpRightIcon size={14} weight="bold"/></span></a>
+          <a href={wa()} className="group relative overflow-hidden rounded-full border border-aurora/60 px-5 py-2 text-sm text-snow transition-colors duration-300 hover:text-navy"><span className="absolute inset-0 translate-y-full bg-aurora transition-transform duration-500 group-hover:translate-y-0 group-focus-visible:translate-y-0"/><span className="relative group-focus-visible:text-navy">Book trip</span></a>
           <button className="p-2.5 lg:hidden" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open}>{open ? <XIcon size={22}/> : <ListIcon size={22}/>}</button>
         </div>
       </div>

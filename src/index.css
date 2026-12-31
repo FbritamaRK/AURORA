@@ -29,3 +29,10 @@ body{overflow-x:clip}
 @keyframes sway{to{transform:translateX(45%) skewX(-18deg) scaleY(.7)}}
 @media (prefers-reduced-motion:reduce){.curtain{animation:none}}
 .notch{clip-path:polygon(0 0,100% 0,100% calc(100% - 72px),calc(100% - 8px) calc(100% - 64px),calc(100% - 64px) calc(100% - 64px),calc(100% - 64px) calc(100% - 8px),calc(100% - 72px) 100%,0 100%)}
+.veil{position:absolute;top:-20vh;height:60vh;width:90vw;filter:blur(70px);opacity:.1;animation:veil 16s ease-in-out infinite alternate}
+.veil-b{animation-delay:-8s}
+@keyframes veil{to{transform:translate(12vw,8vh) skewX(-20deg) scaleY(1.4)}}
+.meteor{position:absolute;width:130px;height:1px;background:linear-gradient(90deg,#fff,rgb(141 216 245/.5),transparent);opacity:0;animation:fall linear infinite}
+@keyframes fall{0%{opacity:0;transform:rotate(-35deg) translateX(0)}2%{opacity:.8}12%,100%{opacity:0;transform:rotate(-35deg) translateX(-45vw)}}
+.twinkle{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 6px 1px rgb(141 216 245/.7);animation:twinkle ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.05;transform:scale(.6)}50%{opacity:.85;transform:scale(1.15)}}
