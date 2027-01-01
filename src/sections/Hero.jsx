@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { Pause, Play } from 'lucide-react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
+import Night from '../components/Night'
 import Aurora from '../reactbits/Aurora'
 import { wa } from '../data'
 const names = ['Northern Europe','Reykjavik','Tromsø','Rovaniemi','Abisko']
@@ -27,6 +28,7 @@ export default function Hero() {
       <div className="absolute inset-0 opacity-45 mix-blend-screen"><Aurora colorStops={['#6EE7B7','#8DD8F5','#6EE7B7']} amplitude={1.2} blend={.6}/></div>
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-64 bg-linear-to-t from-navy via-navy/70 to-transparent"/>
       </div>
+      <Night/>
       <div className="copy relative mx-auto w-full max-w-4xl px-6 text-center">
         <h1 className="text-5xl leading-none sm:text-7xl lg:text-8xl">
           {['Chase the lights,', 'experience the magic.'].map((line, n) => (
